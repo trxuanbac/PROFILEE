@@ -13,12 +13,12 @@ assert.equal(existsSync(pdfPath), true, `CV PDF file should exist: ${pdfPath}`);
 
 assert.match(
   heroVue,
-  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-english`;/,
+  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-ai`;/,
   "Hero Download CV button should open the cache-busted CV page first",
 );
 assert.match(
   contactVue,
-  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-english`;/,
+  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-ai`;/,
   "Contact Download CV link should open the cache-busted CV page first",
 );
 assert.doesNotMatch(
@@ -29,68 +29,44 @@ assert.doesNotMatch(
 
 assert.match(
   cvHtml,
-  /<a\s+href="\.\/CV-Tran-Xuan-Bac-2026\.pdf\?v=20261215-english"\s+download="CV-Tran-Xuan-Bac-2026\.pdf"\s+onclick="downloadPdf\(event\)">Download CV PDF<\/a>/,
+  /<a\s+href="\.\/CV-Tran-Xuan-Bac-2026\.pdf\?v=20261215-ai"\s+download="CV-Tran-Xuan-Bac-2026\.pdf"\s+onclick="downloadPdf\(event\)">Download CV PDF<\/a>/,
   "CV page should have a cache-busted PDF download link",
 );
 assert.match(
   cvHtml,
-  /BACKEND \.NET DEVELOPER \| SYSTEM ANALYST/,
-  "Default CV should target only Backend .NET and System Analysis",
+  /<p class="headline">AI ENGINEER \| DATA SCIENCE<\/p>/,
+  "Default CV should target AI Engineer and Data Science",
 );
 assert.match(
   cvHtml,
-  /Seeking to apply my academic knowledge to real business processes and projects while strengthening my skills in software development, databases, and systems analysis\.\s+Aiming to contribute effectively to company projects and grow into a professional with strong technical expertise\./,
-  "CV career objective should use the updated professional development summary",
+  /seeking an AI Engineer \/ Data Science internship/,
+  "CV career objective should state the AI / Data Science direction",
 );
 assert.match(
   cvHtml,
-  /<div><strong>Languages:<\/strong><\/div>\s+<div>C#, Python, JavaScript, SQL, HTML\/CSS<\/div>/,
-  "CV skills should include the requested languages",
+  /<div><strong>AI \/ Computer Vision:<\/strong><\/div>\s+<div>PyTorch, Diffusers/,
+  "CV skills should list the AI / computer vision stack",
 );
 assert.match(
   cvHtml,
-  /<div><strong>Backend:<\/strong><\/div>\s+<div>ASP\.NET Core MVC\/Web API, Entity Framework Core, RESTful API, ASP\.NET Core Identity<\/div>/,
-  "CV skills should include the requested backend stack",
+  /<div><strong>Data &amp; ML:<\/strong><\/div>\s+<div>pandas, scikit-learn/,
+  "CV skills should list the data and ML stack",
 );
-assert.match(
-  cvHtml,
-  /<div><strong>Databases:<\/strong><\/div>\s+<div>SQL Server, PostgreSQL, MySQL, SQLite<\/div>/,
-  "CV skills should include the requested databases",
-);
-assert.match(
-  cvHtml,
-  /<div><strong>Tools:<\/strong><\/div>\s+<div>Git\/GitHub, Docker\/Docker Compose, Postman<\/div>/,
-  "CV skills should include the requested tools",
-);
-assert.doesNotMatch(
-  cvHtml,
-  /Analysis & Testing/,
-  "CV skills should not include the removed Analysis & Testing group",
+const projectTitles = [...cvHtml.matchAll(/<div class="item-title">\s+<span>([^<]+)<\/span>/g)].map((m) => m[1]);
+assert.ok(projectTitles.findIndex((t) => t.startsWith("WeatherGen")) >= 0, "CV should include WeatherGen");
+assert.ok(
+  projectTitles.findIndex((t) => t.startsWith("WeatherGen")) < projectTitles.findIndex((t) => t.startsWith("WebBanHangOnline")),
+  "WeatherGen should come before the .NET projects",
 );
 assert.match(
   cvHtml,
   /WebBanHangOnline - Fashion E-commerce Website \| Personal Project/,
   "CV WebBanHangOnline project title should use English",
 );
-assert.match(
-  cvHtml,
-  /Built a fashion e-commerce system using ASP\.NET Core MVC, Entity Framework Core, SQL Server, Bootstrap, and jQuery\./,
-  "CV WebBanHangOnline project should include the shortened stack summary",
-);
-assert.match(
-  cvHtml,
-  /Analyzed requirements and prepared system documentation, including BRD, SRS, Use Cases, ERD, API specifications, OpenAPI\/Swagger documentation, Postman collections, and API test cases\./,
-  "CV WebBanHangOnline project should include the system documentation summary",
-);
 assert.doesNotMatch(
   cvHtml,
-  /Mục tiêu nghề nghiệp|Học vấn|Kỹ năng chuyên môn|Dự án cá nhân|Đồ án|Phát triển|Triển khai/,
-  "Online CV should no longer contain Vietnamese headings or project descriptions",
-);
-assert.doesNotMatch(
-  cvHtml,
-  /Developed admin features for managing products/,
-  "CV WebBanHangOnline project should not include the longer old English bullet list",
+  /Mục tiêu nghề nghiệp|Học vấn|Kỹ năng chuyên môn|Dự án cá nhân|Đồ án|Phát triển|Triển khai|Chương trình/,
+  "Online CV should not contain Vietnamese text",
 );
 assert.doesNotMatch(
   cvHtml,
@@ -99,13 +75,13 @@ assert.doesNotMatch(
 );
 assert.match(
   indexHtml,
-  /Backend \.NET Intern\/Fresher \| System Analysis/,
-  "Portfolio metadata should target only Backend .NET and System Analysis",
+  /AI Engineer \| Data Science/,
+  "Portfolio metadata should target AI Engineer and Data Science",
 );
 assert.match(
   enMessages + viMessages,
-  /BACKEND \.NET DEVELOPER \| SYSTEM ANALYST/,
-  "Portfolio hero title should target only Backend .NET and System Analysis",
+  /AI ENGINEER \| DATA SCIENCE/,
+  "Portfolio hero title should target AI Engineer and Data Science",
 );
 assert.doesNotMatch(
   cvHtml,

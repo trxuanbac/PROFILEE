@@ -107,21 +107,21 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "C#, Python, JavaScript, SQL" },
-  { name: "ASP.NET Core MVC / Web API" },
-  { name: "EF Core, REST API, Identity, SignalR" },
-  { name: "SQL Server, PostgreSQL, MySQL" },
-  { name: "Docker, Git/GitHub, Postman, Swagger" },
-  { name: "Requirement Analysis, Use Case, ERD, SRS" },
+  { name: "Python, SQL, C#, TypeScript" },
+  { name: "PyTorch, Diffusers, ControlNet" },
+  { name: "YOLO, OpenCLIP, model benchmarking" },
+  { name: "pandas, scikit-learn, EDA, ML models" },
+  { name: "ASP.NET Core Web API, SQL Server" },
+  { name: "Git/GitHub, Kaggle, Docker, Postman" },
 ] as const satisfies { name: string }[];
 
 const SERVICES_DE = [
-  { name: "C#, Python, JavaScript, SQL" },
-  { name: "ASP.NET Core MVC / Web API" },
-  { name: "EF Core, REST API, Identity, SignalR" },
-  { name: "SQL Server, PostgreSQL, MySQL" },
-  { name: "Docker, Git/GitHub, Postman, Swagger" },
-  { name: "Requirement Analysis, Use Case, ERD, SRS" },
+  { name: "Python, SQL, C#, TypeScript" },
+  { name: "PyTorch, Diffusers, ControlNet" },
+  { name: "YOLO, OpenCLIP, model benchmarking" },
+  { name: "pandas, scikit-learn, EDA, ML models" },
+  { name: "ASP.NET Core Web API, SQL Server" },
+  { name: "Git/GitHub, Kaggle, Docker, Postman" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {

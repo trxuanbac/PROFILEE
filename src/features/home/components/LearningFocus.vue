@@ -2,10 +2,10 @@
 import { t } from "../../../i18n/utils/translate";
 
 const items = [
-  "learning-clean-architecture",
-  "learning-docker",
-  "learning-api-security",
-  "learning-sql-performance",
+  "learning-diffusion",
+  "learning-evaluation",
+  "learning-data",
+  "learning-serving",
 ] as const;
 </script>
 

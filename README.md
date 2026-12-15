@@ -1,6 +1,6 @@
 # Trần Xuân Bắc Portfolio
 
-Personal portfolio site for Backend .NET, System Analysis, API Testing, and software project case studies.
+Personal portfolio site for AI Engineering, Data Science, and software project case studies.
 
 Live site: https://trxuanbac.github.io/PROFILEE/
 

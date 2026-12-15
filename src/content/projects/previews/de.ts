@@ -16,6 +16,15 @@ export default [
     outcome: "Giữ 90,4% vật thể, dùng lại được nhãn",
   },
   {
+    title: "Student Performance",
+    slug: "student-performance",
+    thumbnail: studentEda,
+    description: "Khai phá dữ liệu và Machine Learning",
+    role: "Data Analysis",
+    stack: ["Python", "Pandas", "ML"],
+    outcome: "Làm sạch dữ liệu, mô hình hóa và đánh giá",
+  },
+  {
     title: "WebBanHangOnline",
     slug: "webbanhangonline",
     thumbnail: webbanhangHome,
@@ -32,14 +41,5 @@ export default [
     role: "Backend + Reports",
     stack: ["Python", "Flask", "CSV"],
     outcome: "Upload, xử lý, phân quyền và xuất báo cáo",
-  },
-  {
-    title: "Student Performance",
-    slug: "student-performance",
-    thumbnail: studentEda,
-    description: "Khai phá dữ liệu và Machine Learning",
-    role: "Data Analysis",
-    stack: ["Python", "Pandas", "ML"],
-    outcome: "Làm sạch dữ liệu, mô hình hóa và đánh giá",
   },
 ] as const satisfies ProjectPreview[];

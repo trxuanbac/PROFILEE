@@ -2,9 +2,9 @@ import type { Locale } from "../../i18n/types";
 
 export const projectIds = [
   "weathergen",
+  "student-performance",
   "webbanhangonline",
   "scant-reports",
-  "student-performance",
 ];
 
 function simplifyModules(glob: Record<string, any>) {

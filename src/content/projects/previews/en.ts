@@ -16,6 +16,15 @@ export default [
     outcome: "90.4% of objects kept, labels reusable",
   },
   {
+    title: "Student Performance",
+    slug: "student-performance",
+    thumbnail: studentEda,
+    description: "Data mining and ML pipeline",
+    role: "Data Analysis",
+    stack: ["Python", "Pandas", "ML"],
+    outcome: "Cleaned data, modeled performance, compared results",
+  },
+  {
     title: "WebBanHangOnline",
     slug: "webbanhangonline",
     thumbnail: webbanhangHome,
@@ -32,14 +41,5 @@ export default [
     role: "Backend + Reports",
     stack: ["Python", "Flask", "CSV"],
     outcome: "Upload, process, authorize, export reports",
-  },
-  {
-    title: "Student Performance",
-    slug: "student-performance",
-    thumbnail: studentEda,
-    description: "Data mining and ML pipeline",
-    role: "Data Analysis",
-    stack: ["Python", "Pandas", "ML"],
-    outcome: "Cleaned data, modeled performance, compared results",
   },
 ] as const satisfies ProjectPreview[];
