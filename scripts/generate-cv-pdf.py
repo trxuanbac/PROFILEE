@@ -210,6 +210,10 @@ def build_cv(output_path, cv_data):
                 Paragraph("Hanoi, Vietnam | <i>2023 - 2026</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
             ],
             [
+                Paragraph("<b>VinUniversity</b> - AI Thực Chiến (Applied AI) Program (in progress)", styles["body_bold"]),
+                Paragraph("Hanoi, Vietnam | <i>11/2026 - Present</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
+            ],
+            [
                 Paragraph("<b>English:</b> Technical documentation reading proficiency", styles["body"]),
                 Paragraph("", styles["body"])
             ]
