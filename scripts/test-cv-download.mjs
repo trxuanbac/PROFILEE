@@ -13,12 +13,12 @@ assert.equal(existsSync(pdfPath), true, `CV PDF file should exist: ${pdfPath}`);
 
 assert.match(
   heroVue,
-  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-ai`;/,
+  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261216-objective`;/,
   "Hero Download CV button should open the cache-busted CV page first",
 );
 assert.match(
   contactVue,
-  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261215-ai`;/,
+  /const cvPagePath = `\$\{import\.meta\.env\.BASE_URL\}files\/CV-Tran-Xuan-Bac\.html\?v=20261216-objective`;/,
   "Contact Download CV link should open the cache-busted CV page first",
 );
 assert.doesNotMatch(
@@ -29,7 +29,7 @@ assert.doesNotMatch(
 
 assert.match(
   cvHtml,
-  /<a\s+href="\.\/CV-Tran-Xuan-Bac-2026\.pdf\?v=20261215-ai"\s+download="CV-Tran-Xuan-Bac-2026\.pdf"\s+onclick="downloadPdf\(event\)">Download CV PDF<\/a>/,
+  /<a\s+href="\.\/CV-Tran-Xuan-Bac-2026\.pdf\?v=20261216-objective"\s+download="CV-Tran-Xuan-Bac-2026\.pdf"\s+onclick="downloadPdf\(event\)">Download CV PDF<\/a>/,
   "CV page should have a cache-busted PDF download link",
 );
 assert.match(
@@ -39,8 +39,8 @@ assert.match(
 );
 assert.match(
   cvHtml,
-  /seeking an AI Engineer \/ Data Science internship/,
-  "CV career objective should state the AI / Data Science direction",
+  /Seeking to apply my academic knowledge to real business processes and projects while strengthening my skills in software development, databases, and systems analysis\.\s+Aiming to contribute effectively to company projects and grow into a professional with strong technical expertise\./,
+  "CV career objective should use the professional development summary",
 );
 assert.match(
   cvHtml,
