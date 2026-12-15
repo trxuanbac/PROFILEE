@@ -304,9 +304,9 @@
   <body>
     <div class="toolbar">
       <a href="../index.html">Quay lại trang cá nhân</a>
-      <a href="./CV-Tran-Xuan-Bac-VI.pdf?v=20260923-languages" download="CV-Tran-Xuan-Bac-VI.pdf" onclick="downloadPdf(event)">Tải CV PDF</a>
+      <a href="./CV-Tran-Xuan-Bac-VI.pdf?v=20261215-weathergen" download="CV-Tran-Xuan-Bac-VI.pdf" onclick="downloadPdf(event)">Tải CV PDF</a>
       <button type="button" onclick="window.print()">In CV</button>
-      <a href="./CV-Tran-Xuan-Bac.html?v=20260923-languages" lang="en">English CV</a>
+      <a href="./CV-Tran-Xuan-Bac.html?v=20261215-weathergen" lang="en">English CV</a>
     </div>
 
     <main>
@@ -342,6 +342,16 @@
             <div class="right">
               Hà Nội, Việt Nam<br>
               <span class="italic">2023 – nay</span>
+            </div>
+          </div>
+          <div class="row" style="margin-top: 6px;">
+            <div>
+              <strong>Trường Đại học VinUni (VinUniversity)</strong><br>
+              <span class="italic">Chương trình AI Thực Chiến (đang học)</span>
+            </div>
+            <div class="right">
+              Hà Nội, Việt Nam<br>
+              <span class="italic">11/2026 – nay</span>
             </div>
           </div>
           <div style="margin-top: 6px;">
@@ -389,6 +399,22 @@
       <section>
         <h2>Dự án</h2>
         <div class="section-body">
+          <div class="item">
+            <div class="item-title">
+              <span>WeatherGen - Đổi thời tiết cho ảnh lái xe đã gán nhãn | Dự án chương trình AI Thực Chiến (VinUni)</span>
+              <span>2026</span>
+            </div>
+            <div class="links">
+              GitHub:
+              <a href="https://github.com/trxuanbac/weather-diffusion">github.com/trxuanbac/weather-diffusion</a>
+            </div>
+            <ul>
+              <li>Đổi ảnh lái xe BDD100K ban ngày thành mưa, sương, tuyết hoặc ban đêm mà bounding box vẫn đúng. Xây dựng pipeline E (Stable Diffusion + ControlNet, phục hồi chi tiết trong box) bằng PyTorch.</li>
+              <li>Benchmark D/E trên Kaggle T4 (YOLO11m): giữ <strong>90,4%</strong> vật thể (+11,7 điểm), <strong>79,4%</strong> vật thể nhỏ (+28,9 điểm); ảnh bị loại giảm từ 16/50 xuống 5/50.</li>
+              <li>Nghiên cứu chiều đêm sang ngày (biến thể F/G, CLIP-KID). Công nghệ: FastAPI, GPU Modal, React, YOLO/OpenCLIP.</li>
+            </ul>
+          </div>
+
           <div class="item">
             <div class="item-title">
               <span>WebBanHangOnline - Website thương mại điện tử thời trang | Dự án cá nhân</span>

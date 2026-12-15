@@ -304,9 +304,9 @@
   <body>
     <div class="toolbar">
       <a href="../index.html">Back to Portfolio</a>
-      <a href="./CV-Tran-Xuan-Bac-2026.pdf?v=20260923-languages" download="CV-Tran-Xuan-Bac-2026.pdf" onclick="downloadPdf(event)">Download CV PDF</a>
+      <a href="./CV-Tran-Xuan-Bac-2026.pdf?v=20261215-weathergen" download="CV-Tran-Xuan-Bac-2026.pdf" onclick="downloadPdf(event)">Download CV PDF</a>
       <button type="button" onclick="window.print()">Print CV</button>
-      <a href="./CV-Tran-Xuan-Bac-VI.html?v=20260923-languages" lang="vi">CV tiếng Việt</a>
+      <a href="./CV-Tran-Xuan-Bac-VI.html?v=20261215-weathergen" lang="vi">CV tiếng Việt</a>
     </div>
 
     <main>
@@ -342,6 +342,16 @@
             <div class="right">
               Hanoi, Vietnam<br>
               <span class="italic">2023 – Present</span>
+            </div>
+          </div>
+          <div class="row" style="margin-top: 6px;">
+            <div>
+              <strong>VinUniversity</strong><br>
+              <span class="italic">AI Thực Chiến (Applied AI) Program (in progress)</span>
+            </div>
+            <div class="right">
+              Hanoi, Vietnam<br>
+              <span class="italic">11/2026 – Present</span>
             </div>
           </div>
           <div style="margin-top: 6px;">
@@ -389,6 +399,22 @@
       <section>
         <h2>Projects</h2>
         <div class="section-body">
+          <div class="item">
+            <div class="item-title">
+              <span>WeatherGen - Weather Diffusion for Labeled Driving Images | VinUni AI Thực Chiến Project</span>
+              <span>2026</span>
+            </div>
+            <div class="links">
+              GitHub:
+              <a href="https://github.com/trxuanbac/weather-diffusion">github.com/trxuanbac/weather-diffusion</a>
+            </div>
+            <ul>
+              <li>Turns clear-day BDD100K driving photos into rain, fog, snow, dusk or night with every bounding box kept valid. Built pipeline E (Stable Diffusion 1.5 + ControlNet, plus detail restoration inside label boxes) with PyTorch.</li>
+              <li>Benchmarked D vs E on Kaggle T4 with an independent YOLO11m: objects kept rose to <strong>90.4%</strong> (+11.7 pts), small objects to <strong>79.4%</strong> (+28.9 pts); rejected images fell from 16/50 to 5/50.</li>
+              <li>Researched night-to-day (variants F/G, CLIP-KID). Stack: FastAPI on Modal GPU, React + TypeScript, YOLO/OpenCLIP, GitHub Actions.</li>
+            </ul>
+          </div>
+
           <div class="item">
             <div class="item-title">
               <span>WebBanHangOnline - Fashion E-commerce Website | Personal Project</span>
