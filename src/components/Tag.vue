@@ -112,6 +112,11 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
       color: white;
     }
 
+    &-pytorch {
+      background-color: #ee4c2c;
+      color: white;
+    }
+
     &-analysis {
       color: var(--color-text-400);
       border-color: var(--color-grayscale-400);

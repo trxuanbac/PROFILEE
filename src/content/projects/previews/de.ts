@@ -1,10 +1,20 @@
 import backendWorkspace from "../../../assets/images/profile/backend-workspace.png";
 import studentEda from "../../../assets/images/profile/01_eda.png";
 import webbanhangHome from "../../../assets/images/projects/source-profile/webbanhang-home.jpg";
+import weathergenLanding from "../../../assets/images/projects/weathergen/landing-vi.jpg";
 
 import type { ProjectPreview } from "../../types";
 
 export default [
+  {
+    title: "WeatherGen",
+    slug: "weathergen",
+    thumbnail: weathergenLanding,
+    description: "Đổi thời tiết cho ảnh lái xe đã gán nhãn",
+    role: "Pipeline AI + benchmark",
+    stack: ["Python", "Stable Diffusion", "React"],
+    outcome: "Giữ 90,4% vật thể, dùng lại được nhãn",
+  },
   {
     title: "WebBanHangOnline",
     slug: "webbanhangonline",

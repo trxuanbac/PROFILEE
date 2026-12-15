@@ -17,7 +17,8 @@ export type TagVariant =
   | "sqlserver"
   | "python"
   | "docker"
-  | "analysis";
+  | "analysis"
+  | "pytorch";
 
 export const tagLabels = {
   three: "Three.js",
@@ -39,4 +40,5 @@ export const tagLabels = {
   python: "Python",
   docker: "Docker",
   analysis: "Analysis",
+  pytorch: "PyTorch",
 } as const satisfies Record<TagVariant, string>;

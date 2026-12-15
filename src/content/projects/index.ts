@@ -1,6 +1,7 @@
 import type { Locale } from "../../i18n/types";
 
 export const projectIds = [
+  "weathergen",
   "webbanhangonline",
   "scant-reports",
   "student-performance",

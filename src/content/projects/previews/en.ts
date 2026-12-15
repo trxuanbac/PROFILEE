@@ -1,10 +1,20 @@
 import backendWorkspace from "../../../assets/images/profile/backend-workspace.png";
 import studentEda from "../../../assets/images/profile/01_eda.png";
 import webbanhangHome from "../../../assets/images/projects/source-profile/webbanhang-home.jpg";
+import weathergenLanding from "../../../assets/images/projects/weathergen/landing-en.jpg";
 
 import type { ProjectPreview } from "../../types";
 
 export default [
+  {
+    title: "WeatherGen",
+    slug: "weathergen",
+    thumbnail: weathergenLanding,
+    description: "Weather diffusion for labeled driving photos",
+    role: "AI pipeline + benchmarks",
+    stack: ["Python", "Stable Diffusion", "React"],
+    outcome: "90.4% of objects kept, labels reusable",
+  },
   {
     title: "WebBanHangOnline",
     slug: "webbanhangonline",
