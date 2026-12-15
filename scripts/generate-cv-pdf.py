@@ -206,12 +206,12 @@ def build_cv(output_path, cv_data):
     edu_table = Table(
         [
             [
-                Paragraph("<b>Dai Nam University</b> - Bachelor of Information Technology", styles["body_bold"]),
-                Paragraph("Hanoi, Vietnam | <i>2023 - 2026</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
+                Paragraph("<b>VinUniversity</b> - Chương trình Đào tạo Nhân tài AI thực chiến", styles["body_bold"]),
+                Paragraph("Hanoi, Vietnam | <i>11/2026 - Present</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
             ],
             [
-                Paragraph("<b>VinUniversity</b> - AI Thực Chiến (Applied AI) Program (in progress)", styles["body_bold"]),
-                Paragraph("Hanoi, Vietnam | <i>11/2026 - Present</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
+                Paragraph("<b>Dai Nam University</b> - Bachelor of Information Technology", styles["body_bold"]),
+                Paragraph("Hanoi, Vietnam | <i>2023 - 2026</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
             ],
             [
                 Paragraph("<b>English:</b> Technical documentation reading proficiency", styles["body"]),
@@ -308,6 +308,16 @@ def main():
         ],
         "projects": [
             {
+                "name": "WeatherGen - Weather Diffusion for Labeled Driving Images | VinUni Practical AI Talent Program",
+                "year": "2026",
+                "github": "https://github.com/trxuanbac/weather-diffusion",
+                "bullets": [
+                    "Turns clear-day BDD100K driving photos into rain, fog, snow, dusk or night with every bounding box kept valid; built pipeline E (Stable Diffusion 1.5 + ControlNet, plus detail restoration inside label boxes) with Python and PyTorch.",
+                    "Benchmarked D vs E on Kaggle T4 with an independent YOLO11m: objects kept rose to <b>90.4%</b> (+11.7 pts), small objects to <b>79.4%</b> (+28.9 pts); rejected images fell from 16/50 to 5/50.",
+                    "System: FastAPI job API (submit, poll steps, fetch result) on Modal GPU, YOLO/OpenCLIP label check, React web app, GitHub Actions CI/CD with automatic backend deploy.",
+                ],
+            },
+            {
                 "name": "WebBanHangOnline - Online Fashion E-commerce Website (ASP.NET Core)",
                 "year": "2026",
                 "github": "https://github.com/trxuanbac/WebBanHangOnline.git",
@@ -317,16 +327,6 @@ def main():
                     "Developed RESTful APIs with Swagger/OpenAPI documentation for catalog search, admin analytics, order processing, and payment webhook integrations.",
                     "Integrated payment gateways (VNPay, MoMo, VietQR, COD), SignalR realtime notification hub, and Gemini AI chatbot for product consultation.",
                     "Containerized web application and SQL Server database with Docker Compose for consistent multi-container deployments.",
-                ],
-            },
-            {
-                "name": "WeatherGen - Weather Diffusion for Labeled Driving Images | VinUni AI Thực Chiến Project",
-                "year": "2026",
-                "github": "https://github.com/trxuanbac/weather-diffusion",
-                "bullets": [
-                    "Turns clear-day BDD100K driving photos into rain, fog, snow, dusk or night with every bounding box kept valid; built pipeline E (Stable Diffusion 1.5 + ControlNet, plus detail restoration inside label boxes) with Python and PyTorch.",
-                    "Benchmarked D vs E on Kaggle T4 with an independent YOLO11m: objects kept rose to <b>90.4%</b> (+11.7 pts), small objects to <b>79.4%</b> (+28.9 pts); rejected images fell from 16/50 to 5/50.",
-                    "System: FastAPI job API (submit, poll steps, fetch result) on Modal GPU, YOLO/OpenCLIP label check, React web app, GitHub Actions CI/CD with automatic backend deploy.",
                 ],
             },
             {
