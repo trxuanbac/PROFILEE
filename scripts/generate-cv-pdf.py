@@ -320,6 +320,16 @@ def main():
                 ],
             },
             {
+                "name": "WeatherGen - Weather Diffusion for Labeled Driving Images | VinUni AI Thực Chiến Project",
+                "year": "2026",
+                "github": "https://github.com/trxuanbac/weather-diffusion",
+                "bullets": [
+                    "Turns clear-day BDD100K driving photos into rain, fog, snow, dusk or night with every bounding box kept valid; built pipeline E (Stable Diffusion 1.5 + ControlNet, plus detail restoration inside label boxes) with Python and PyTorch.",
+                    "Benchmarked D vs E on Kaggle T4 with an independent YOLO11m: objects kept rose to <b>90.4%</b> (+11.7 pts), small objects to <b>79.4%</b> (+28.9 pts); rejected images fell from 16/50 to 5/50.",
+                    "System: FastAPI job API (submit, poll steps, fetch result) on Modal GPU, YOLO/OpenCLIP label check, React web app, GitHub Actions CI/CD with automatic backend deploy.",
+                ],
+            },
+            {
                 "name": "Scant Reports - Data Processing and Report Generation Web Application",
                 "year": "2026",
                 "github": "https://github.com/trxuanbac/scant.git",
