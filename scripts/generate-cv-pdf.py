@@ -206,7 +206,7 @@ def build_cv(output_path, cv_data):
     edu_table = Table(
         [
             [
-                Paragraph("<b>VinUniversity</b> - Chương trình Đào tạo Nhân tài AI thực chiến", styles["body_bold"]),
+                Paragraph("<b>VinUniversity</b> - Practical AI Talent Training Program", styles["body_bold"]),
                 Paragraph("Hanoi, Vietnam | <i>11/2026 - Present</i>", ParagraphStyle('r', parent=styles['body'], alignment=2))
             ],
             [

@@ -5,7 +5,7 @@ import { t } from "../../../i18n/utils/translate";
 import Social from "../../../components/Social.vue";
 
 const contactElement = ref<HTMLElement | null>(null);
-const cvPagePath = `${import.meta.env.BASE_URL}files/CV-Tran-Xuan-Bac.html?v=20261215-vinuni`;
+const cvPagePath = `${import.meta.env.BASE_URL}files/CV-Tran-Xuan-Bac.html?v=20261215-english`;
 
 onMounted(() => {
   if (contactElement.value) {
